@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expo Go SDK 54 QR Code - DeviceMatrix Mobile</title>
+  <style>
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: #f4f7fc;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    .qr-card {
+      background: #ffffff;
+      border: 2px solid #7c3aed;
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 12px 36px rgba(124, 58, 237, 0.18);
+      text-align: center;
+      max-width: 400px;
+    }
+    .sdk-badge {
+      background: #f3e8ff;
+      color: #7c3aed;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #0f172a;
+      margin: 0 0 6px 0;
+    }
+    p {
+      font-size: 0.88rem;
+      color: #64748b;
+      margin: 0 0 24px 0;
+    }
+    .qr-container {
+      background: #ffffff;
+      padding: 16px;
+      border-radius: 16px;
+      border: 1px solid #e2e8f0;
+      display: inline-block;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+    .qr-img {
+      width: 250px;
+      height: 250px;
+      display: block;
+    }
+    .url-badge {
+      background: #e0e7ff;
+      color: #3730a3;
+      font-family: monospace;
+      font-size: 0.95rem;
+      font-weight: 800;
+      padding: 10px 16px;
+      border-radius: 10px;
+      margin-top: 22px;
+      display: inline-block;
+      word-break: break-all;
+    }
+    .instructions {
+      font-size: 0.8rem;
+      color: #475569;
+      margin-top: 20px;
+      line-height: 1.6;
+      text-align: left;
+      background: #f8fafc;
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="qr-card">
+    <div class="sdk-badge">✨ EXPO SDK 54 READY</div>
+    <h1>Scan with iPhone Camera</h1>
+    <p>Matches the latest Expo Go app on iOS</p>
+    
+    <div class="qr-container">
+      <img 
+        src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=exp://192.168.0.241:8081" 
+        alt="Expo Go SDK 54 QR Code" 
+        class="qr-img"
+      />
+    </div>
+
+    <div class="url-badge">exp://192.168.0.241:8081</div>
+
+    <div class="instructions">
+      <strong>iPhone Scanning Steps:</strong><br>
+      1. Point your <strong>iPhone Camera</strong> at the QR code above.<br>
+      2. Tap the yellow banner: <em>"Open in Expo Go"</em>.<br>
+      3. App loads with full <strong>SDK 54 compatibility</strong>!
+    </div>
+  </div>
+</body>
+</html>

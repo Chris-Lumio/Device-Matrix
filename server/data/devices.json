@@ -1,0 +1,376 @@
+[
+  {
+    "id": "013",
+    "manufacturer": "Sonoff",
+    "modelNumber": "TH320D Elite",
+    "function": "Smart Temperature and Humidity Monitoring Switch",
+    "notes": "",
+    "createdAt": "2026-07-30T13:16:40.908Z",
+    "source": "manual"
+  },
+  {
+    "id": "012",
+    "manufacturer": "Sonoff",
+    "modelNumber": "THR320 Origin 20A",
+    "function": "Snart Temperature and Humidity Monitoring Switch",
+    "notes": "",
+    "createdAt": "2026-07-30T13:12:16.906Z",
+    "source": "manual"
+  },
+  {
+    "id": "011",
+    "manufacturer": "Sonoff",
+    "modelNumber": "SWV-BSP",
+    "function": "Zigbee Smart Water Valve (BSP Type)",
+    "notes": "",
+    "createdAt": "2026-07-30T12:53:56.834Z",
+    "source": "manual"
+  },
+  {
+    "id": "007",
+    "manufacturer": "Aqara",
+    "modelNumber": "Door and Window Sensor",
+    "function": "Door & Window Sensor",
+    "notes": "User Added Device",
+    "createdAt": "2026-07-30T10:38:39.845Z",
+    "source": "manual"
+  },
+  {
+    "id": "008",
+    "manufacturer": "Aqara",
+    "modelNumber": "Smoke Detector",
+    "function": "Safety Sensor / Smoke Detector",
+    "notes": "User Added Device",
+    "createdAt": "2026-07-30T10:38:39.846Z",
+    "source": "manual"
+  },
+  {
+    "id": "009",
+    "manufacturer": "Onkyo",
+    "modelNumber": "7.2 Channel THX Certified Network AV Receiver - TX-NR6100",
+    "function": "Media & AV Receiver",
+    "notes": "User Added Device",
+    "createdAt": "2026-07-30T10:38:39.846Z",
+    "source": "manual"
+  },
+  {
+    "id": "877",
+    "manufacturer": "Raspberry Pi",
+    "modelNumber": "5 8GB",
+    "function": "Single Board Computer",
+    "createdAt": "2026-07-30T09:17:38.078Z",
+    "source": "manual"
+  },
+  {
+    "id": "099",
+    "manufacturer": "Aqara",
+    "modelNumber": "Doorbell Chime G410",
+    "function": "Smart Doorbell & Chime",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "212",
+    "manufacturer": "Aqara",
+    "modelNumber": "Dual Relay Module T2",
+    "function": "Relay Module",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "340",
+    "manufacturer": "Aqara",
+    "modelNumber": "Single Switch Module T1",
+    "function": "Switch Module",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "345",
+    "manufacturer": "Aqara",
+    "modelNumber": "Thermostat W500",
+    "function": "Thermostat / Climate",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "409",
+    "manufacturer": "Aqara",
+    "modelNumber": "DoorLock D200i",
+    "function": "Smart Lock",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "264",
+    "manufacturer": "Aqara",
+    "modelNumber": "Gas Detector",
+    "function": "Safety Sensor / Gas Detector",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "221",
+    "manufacturer": "Aqara",
+    "modelNumber": "Hub M3",
+    "function": "Smart Home Hub",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "665",
+    "manufacturer": "Shelly",
+    "modelNumber": "Wall Display XL",
+    "function": "Control Panel / Display",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "953",
+    "manufacturer": "Sonoff",
+    "modelNumber": "Roller Shutter MINI-ZBRBS",
+    "function": "Shutter Controller",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "863",
+    "manufacturer": "Home Assistant",
+    "modelNumber": "ZBT-2",
+    "function": "Zigbee / Thread Adapter",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "144",
+    "manufacturer": "HikVision",
+    "modelNumber": "DS-KIS620(B) Video Intercom Outdoor",
+    "function": "Intercom / Outdoor Unit",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "861",
+    "manufacturer": "HikVision",
+    "modelNumber": "DS-KIS620(B) Video Intercom Indoor",
+    "function": "Intercom / Indoor Monitor",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "951",
+    "manufacturer": "Cudy",
+    "modelNumber": "8-Port Layer 2 Managed Gigabit POE Switch GS2008PS2",
+    "function": "Network Switch / PoE Switch",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "336",
+    "manufacturer": "Cudy",
+    "modelNumber": "Mesh M3600",
+    "function": "Mesh Router",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "523",
+    "manufacturer": "Aqara",
+    "modelNumber": "Smart Switch Z1 Pro 4 ROCKERS",
+    "function": "Smart Wall Switch",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "639",
+    "manufacturer": "Akuvox",
+    "modelNumber": "10.1 inch Android 12 OS Indoor Monitor",
+    "function": "Indoor Control Monitor",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "487",
+    "manufacturer": "Aqara",
+    "modelNumber": "Motion Sensor P1",
+    "function": "Motion Sensor",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "690",
+    "manufacturer": "Sonoff",
+    "modelNumber": "NSPanel Pro 86 Type Black",
+    "function": "Smart Control Panel",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "537",
+    "manufacturer": "Aqara",
+    "modelNumber": "Temperature & Humidity Sensor",
+    "function": "Climate Sensor",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "322",
+    "manufacturer": "Aqara",
+    "modelNumber": "Roller Shade Controller T1S",
+    "function": "Shade Controller",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "063",
+    "manufacturer": "Aqara",
+    "modelNumber": "Smart Wall Switch H1 2 Rockers",
+    "function": "Smart Wall Switch",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "399",
+    "manufacturer": "Aqara",
+    "modelNumber": "Dimmable Clamping Track H1-2M-Grey",
+    "function": "Lighting & Track Systems",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "790",
+    "manufacturer": "Aqara",
+    "modelNumber": "Embedded Dimmable Track Power Supply H1 (150W)",
+    "function": "Power Supply",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "589",
+    "manufacturer": "Aqara",
+    "modelNumber": "Dimmable Track Linear Conductive Module H1 Grey",
+    "function": "Lighting & Track Systems",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "207",
+    "manufacturer": "Aqara",
+    "modelNumber": "Dimmable Track Spotlight H1 Pro",
+    "function": "Lighting & Track Systems",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "465",
+    "manufacturer": "Aqara",
+    "modelNumber": "Curtain Controller (Sea Version)",
+    "function": "Curtain Controller",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "373",
+    "manufacturer": "Aqara",
+    "modelNumber": "Wireless Remote Switch H1 2 Rockers",
+    "function": "Wireless Remote",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "252",
+    "manufacturer": "Aqara",
+    "modelNumber": "Presence Multi-Sensor FP300",
+    "function": "Presence Sensor",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "519",
+    "manufacturer": "Sonoff",
+    "modelNumber": "MINI-ZB2GS",
+    "function": "Switch Module",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "909",
+    "manufacturer": "Sonoff",
+    "modelNumber": "ZBMINIR2",
+    "function": "Switch Module",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "715",
+    "manufacturer": "TP-Link",
+    "modelNumber": "Omada Gigabit VPN Router - ER7206",
+    "function": "VPN Router",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "795",
+    "manufacturer": "TP-Link",
+    "modelNumber": "JetStream 18-Port Gigabit Smart PoE Switch with 16-Port PoE+ - TL-SG2218P",
+    "function": "PoE Switch",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "228",
+    "manufacturer": "TP-Link",
+    "modelNumber": "Omada Hardware Controller - OC200",
+    "function": "Hardware Controller",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "710",
+    "manufacturer": "TP-Link",
+    "modelNumber": "Omada AX1800 Ceiling Mount WiFi 6 Access Point - EAP613",
+    "function": "Access Point",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "504",
+    "manufacturer": "TP-Link",
+    "modelNumber": "AX1800 WiFi 6 Access Point Outdoor - EAP610",
+    "function": "Outdoor Access Point",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "735",
+    "manufacturer": "Beelink",
+    "modelNumber": "MiniPC S13",
+    "function": "Mini PC / Host",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "396",
+    "manufacturer": "Raspberry Pi",
+    "modelNumber": "5 2GB FS",
+    "function": "Single Board Computer",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "127",
+    "manufacturer": "Sonoff",
+    "modelNumber": "Zigbee Smart Water Valve (BSP Type) - SWV-BSP",
+    "function": "Smart Water Valve",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  },
+  {
+    "id": "651",
+    "manufacturer": "Sonoff",
+    "modelNumber": "NSPanel-86-B",
+    "function": "Smart Control Panel",
+    "createdAt": "2026-07-30T09:17:38.080Z",
+    "source": "manual"
+  }
+]
